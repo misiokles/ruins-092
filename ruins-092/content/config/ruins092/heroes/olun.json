@@ -1,7 +1,11 @@
 {
 	"rn092_olun" : {
 		"army" : [
-			{ "creature" : "rn092_hermit", "max" : 3, "min" : 2 }
+			{
+				"creature" : "rn092_hermit",
+				"max" : 3,
+				"min" : 2
+			}
 		],
 		"class" : "hermit_092",
 		"images" : {
@@ -11,8 +15,14 @@
 			"specialtySmall" : "ruins092/heroes/olun/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "intelligence" },
-			{ "level" : "basic", "skill" : "resistance" }
+			{
+				"level" : "basic",
+				"skill" : "intelligence"
+			},
+			{
+				"level" : "basic",
+				"skill" : "resistance"
+			}
 		],
 
 		"specialty" : {

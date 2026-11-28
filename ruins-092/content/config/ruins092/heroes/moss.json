@@ -1,10 +1,17 @@
 {
 	"rn092_moss" : {
 		"army" : [
-			{ "creature" : "rn092_pygmy", "max" : 15, "min" : 10 }
+			{
+				"creature" : "rn092_pygmy",
+				"max" : 15,
+				"min" : 10
+			}
 		],
 		"class" : "hermit_092",
-		"spellbook" : [ "slow","quicksand" ],
+		"spellbook" : [
+			"slow",
+			"quicksand"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/moss/large.png",
 			"small" : "ruins092/heroes/moss/small.png",
@@ -12,29 +19,29 @@
 			"specialtySmall" : "ruins092/heroes/moss/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "advanced", "skill" : "earthMagic" }
+			{
+				"level" : "advanced",
+				"skill" : "earthMagic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"quicksand1" :
-					{
-						"type" : "SPELL",
-						"subtype" : "spell.quicksand",
-						"val" : 3
-					},
-				"quicksand2" :
-					{
-						"type" : "SPELL",
-						"subtype" : "spell.quicksand",
-						"val" : 3,
-						"valueType" : "AT_LEAST"
-					},
-				"speed" :
-					{
-						"type" : "STACKS_SPEED",
-						"val":-1,
-						"propagator" : "BATTLE_WIDE"
-					}
+				"quicksand1" : {
+					"type" : "SPELL",
+					"subtype" : "spell.quicksand",
+					"val" : 3
+				},
+				"quicksand2" : {
+					"type" : "SPELL",
+					"subtype" : "spell.quicksand",
+					"val" : 3,
+					"valueType" : "AT_LEAST"
+				},
+				"speed" : {
+					"type" : "STACKS_SPEED",
+					"val" : -1,
+					"propagator" : "BATTLE_WIDE"
+				}
 			}
 		},
 		"texts" : {

@@ -1,20 +1,16 @@
 {
-	"rn092_giantSpider" : 
-	{
-		"name" :
-		{
+	"rn092_giantSpider" : {
+		"name" : {
 			"singular" : "Giant Spider",
 			"plural" : "Giant Spiders"
 		},
-		"upgrades":
-		[
+		"upgrades" : [
 			"rn092_ancientSpider"
 		],
 		"level" : 5,
 		"special" : false,
-		"faction" : "ruins_092", 
-		"cost" : 
-		{
+		"faction" : "ruins_092",
+		"cost" : {
 			"wood" : 0,
 			"mercury" : 0,
 			"ore" : 0,
@@ -26,20 +22,18 @@
 		"fightValue" : 777,
 		"aiValue" : 848,
 		"growth" : 3,
-		
+
 		"attack" : 12,
 		"defense" : 10,
 		"hitPoints" : 50,
 		"shots" : 0,
 		"speed" : 5,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 11,
 			"max" : 13
 		},
 		"spellPoints" : 0,
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 8,
 			"max" : 15
 		},
@@ -50,32 +44,29 @@
 				"subtype" : "spell.sorrow",
 				"val" : 10
 			},
-			"predator" : { 
+			"predator" : {
 				"type" : "NO_MORALE"
 			}
 		},
-		"hasDoubleWeek": false,
-		"graphics" :
-		{
+		"hasDoubleWeek" : false,
+		"graphics" : {
 			"animation" : "ruins092/creatures/giantSpider/battle.def",
 			"map" : "ruins092/creatures/giantSpider/adventure.def",
 			"iconSmall" : "ruins092/creatures/giantSpider/small.png",
 			"iconLarge" : "ruins092/creatures/giantSpider/large.png",
-			"timeBetweenFidgets" : 1.00,
-			"animationTime" :
-			{
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
 				"walk" : 1.05,
-				"idle" : 13.00,
-				"attack" : 1.10
+				"idle" : 13.0,
+				"attack" : 1.1
 			}
 		},
-		"sound" :
-		{
-			"attack": "BASLATTK.wav",
-			"defend": "BASLDFND.wav",
-			"killed": "BASLKILL.wav",
-			"move": "BASLMOVE.wav",
-			"wince": "BASLWNCE.wav"
+		"sound" : {
+			"attack" : "BASLATTK.wav",
+			"defend" : "BASLDFND.wav",
+			"killed" : "BASLKILL.wav",
+			"move" : "BASLMOVE.wav",
+			"wince" : "BASLWNCE.wav"
 		}
 	}
 }

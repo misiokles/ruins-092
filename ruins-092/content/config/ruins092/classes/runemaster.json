@@ -1,18 +1,16 @@
 {
-	"runemaster_092" :
-	{
+	"runemaster_092" : {
 		"animation" : {
-			"battle" : 
-			{
+			"battle" : {
 				"female" : "ruins092/classes/runemaster/female.def",
-				"male"   : "ruins092/classes/runemaster/male.def"
+				"male" : "ruins092/classes/runemaster/male.def"
 			}
 		},
 		"mapObject" : {
 			"templates" : {
-				"default" : { 
+				"default" : {
 					"animation" : "ruins092/classes/runemaster/adventure.def",
-					"editorAnimation": "ruins092/classes/runemaster/editor.def" 
+					"editorAnimation" : "ruins092/classes/runemaster/editor.def"
 				}
 			}
 		},
@@ -20,29 +18,25 @@
 		"faction" : "ruins_092",
 		"commander" : "rn092_hermit",
 		"affinity" : "magic",
-		"primarySkills" :
-		{
-			"attack"     : 1,
-			"defence"    : 1,
+		"primarySkills" : {
+			"attack" : 1,
+			"defence" : 1,
 			"spellpower" : 1,
-			"knowledge"  : 2
+			"knowledge" : 2
 		},
-		"lowLevelChance" :
-		{
-			"attack"     : 20,
-			"defence"    : 20,
+		"lowLevelChance" : {
+			"attack" : 20,
+			"defence" : 20,
 			"spellpower" : 30,
-			"knowledge"  : 30
+			"knowledge" : 30
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 25,
-			"defence"    : 20,
+		"highLevelChance" : {
+			"attack" : 25,
+			"defence" : 20,
 			"spellpower" : 25,
-			"knowledge"  : 35
+			"knowledge" : 35
 		},
-		"secondarySkills" :
-		{
+		"secondarySkills" : {
 			"airMagic" : 7,
 			"armorer" : 8,
 			"diplomacy" : 5,
@@ -68,8 +62,7 @@
 			"firstAid" : 5
 		},
 		"defaultTavern" : 2,
-		"tavern" :
-		{
+		"tavern" : {
 			"castle" : 0,
 			"conflux" : 4,
 			"dungeon" : 2,

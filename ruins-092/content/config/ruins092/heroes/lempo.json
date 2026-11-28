@@ -1,10 +1,16 @@
 {
 	"rn092_lempo" : {
 		"army" : [
-			{ "creature" : "rn092_pygmyWarrior", "max" : 15, "min" : 10 }
+			{
+				"creature" : "rn092_pygmyWarrior",
+				"max" : 15,
+				"min" : 10
+			}
 		],
 		"class" : "runemaster_092",
-		"spellbook" : [ "visions" ],
+		"spellbook" : [
+			"visions"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/lempo/large.bmp",
 			"small" : "ruins092/heroes/lempo/small.bmp",
@@ -12,28 +18,31 @@
 			"specialtySmall" : "ruins092/heroes/lempo/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "archery" },
-			{ "level" : "basic", "skill" : "tactics" }
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"bonus1" :
-					{
-						"type" : "NO_TERRAIN_PENALTY",
-						"subtype" : "terrain.rough"
-					},
-				"bonus2" :
-					{
-						"type" : "NO_TERRAIN_PENALTY",
-						"subtype" : "terrain.dirt"
-					},
-				"bonus3" :
-					{
-						"type" : "MOVEMENT",
-						"subtype" : "heroMovementLand",
-						"val" : 200,
-						"valueType" : "BASE_NUMBER"
-					}
+				"bonus1" : {
+					"type" : "NO_TERRAIN_PENALTY",
+					"subtype" : "terrain.rough"
+				},
+				"bonus2" : {
+					"type" : "NO_TERRAIN_PENALTY",
+					"subtype" : "terrain.dirt"
+				},
+				"bonus3" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 200,
+					"valueType" : "BASE_NUMBER"
+				}
 			}
 		},
 		"texts" : {

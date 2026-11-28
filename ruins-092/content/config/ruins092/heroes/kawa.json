@@ -1,11 +1,21 @@
 {
 	"rn092_kawa" : {
 		"army" : [
-			{ "creature" : "rn092_solitary", "max" : 6, "min" : 3 },
-			{ "creature" : "rn092_hermit", "max" : 3, "min" : 2 }
+			{
+				"creature" : "rn092_solitary",
+				"max" : 6,
+				"min" : 3
+			},
+			{
+				"creature" : "rn092_hermit",
+				"max" : 3,
+				"min" : 2
+			}
 		],
 		"class" : "hermit_092",
-		"spellbook" : [ "forceField" ],
+		"spellbook" : [
+			"forceField"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/kawa/large.bmp",
 			"small" : "ruins092/heroes/kawa/small.bmp",
@@ -13,37 +23,62 @@
 			"specialtySmall" : "ruins092/heroes/kawa/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "wisdom" },
-			{ "level" : "basic", "skill" : "tactics" }
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			}
 		],
 		"specialty" : {
-			"bonuses" :  {
-				"bonus1" : 
-					{	
-						"subtype" : "spell.forceField",
-						"type" : "SPELL",
-						"val" : 3
-					},
-				"bonus2" :
-					{	
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_solitary", "includeUpgrades": true} ],
-						"type" : "NO_WALL_PENALTY"
-					},
-				"bonus3" :
-					{	
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "sharpshooter", "includeUpgrades": false} ],
-						"type" : "NO_WALL_PENALTY"
-					},
-				"bonus4" :
-					{	
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} ],
-						"type" : "NO_WALL_PENALTY"
-					},
-				"bonus5" :
-					{	
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "lizardman", "includeUpgrades": true} ],
-						"type" : "NO_WALL_PENALTY"
-					}
+			"bonuses" : {
+				"bonus1" : {
+					"subtype" : "spell.forceField",
+					"type" : "SPELL",
+					"val" : 3
+				},
+				"bonus2" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rn092_solitary",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "NO_WALL_PENALTY"
+				},
+				"bonus3" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "sharpshooter",
+							"includeUpgrades" : false
+						}
+					],
+					"type" : "NO_WALL_PENALTY"
+				},
+				"bonus4" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "woodElf",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "NO_WALL_PENALTY"
+				},
+				"bonus5" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lizardman",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "NO_WALL_PENALTY"
+				}
 			}
 		},
 		"texts" : {

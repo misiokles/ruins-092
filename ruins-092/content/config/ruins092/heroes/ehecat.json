@@ -1,9 +1,21 @@
- {
+{
 	"rn092_ehecat" : {
 		"army" : [
-			{ "creature" : "rn092_birdStalker", "max" : 10, "min" : 5 },
-			{ "creature" : "rn092_birdStalker", "max" : 6, "min" : 3 },
-			{ "creature" : "rn092_birdStalker", "max" : 5, "min" : 2 }
+			{
+				"creature" : "rn092_birdStalker",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "rn092_birdStalker",
+				"max" : 6,
+				"min" : 3
+			},
+			{
+				"creature" : "rn092_birdStalker",
+				"max" : 5,
+				"min" : 2
+			}
 		],
 		"class" : "guardian_092",
 		"images" : {
@@ -13,8 +25,14 @@
 			"specialtySmall" : "ruins092/heroes/ehecat/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "leadership" },
-			{ "level" : "basic", "skill" : "scouting" }
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			},
+			{
+				"level" : "basic",
+				"skill" : "scouting"
+			}
 		],
 
 		"specialty" : {

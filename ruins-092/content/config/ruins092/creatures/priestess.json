@@ -1,20 +1,16 @@
 {
-	"rn092_priestess" : 
-	{
-		"name" :
-		{
+	"rn092_priestess" : {
+		"name" : {
 			"singular" : "Priestess",
 			"plural" : "Priestesses"
 		},
-		"upgrades":
-		[
+		"upgrades" : [
 			"rn092_highPriestess"
 		],
 		"level" : 6,
 		"special" : false,
-		"faction" : "ruins_092", 
-		"cost" : 
-		{
+		"faction" : "ruins_092",
+		"cost" : {
 			"wood" : 0,
 			"mercury" : 0,
 			"ore" : 0,
@@ -26,27 +22,25 @@
 		"fightValue" : 558,
 		"aiValue" : 573,
 		"growth" : 2,
-		
+
 		"attack" : 15,
 		"defense" : 12,
 		"hitPoints" : 65,
 		"shots" : 25,
 		"speed" : 7,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 15,
 			"max" : 20
 		},
 		"spellPoints" : 50,
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 7,
 			"max" : 15
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"shooter": {
-				"type":"SHOOTER"
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
 			"spellPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",
@@ -56,31 +50,38 @@
 				"type" : "CASTS",
 				"val" : 1
 			},
-			"spellcaster":{
+			"spellcaster" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.prayer",
 				"val" : 2
-			},
+			}
 		},
-		"hasDoubleWeek": false,
-		"graphics" :
-		{
+		"hasDoubleWeek" : false,
+		"graphics" : {
 			"animation" : "ruins092/creatures/priestess/battle.def",
 			"map" : "ruins092/creatures/priestess/adventure.def",
 			"iconSmall" : "ruins092/creatures/priestess/small.png",
 			"iconLarge" : "ruins092/creatures/priestess/large.png",
-			"timeBetweenFidgets" : 1.10,
-			"animationTime" :
-			{
-				"walk" : 1.40,
-				"idle" : 13.00,
-				"attack" : 1.00
+			"timeBetweenFidgets" : 1.1,
+			"animationTime" : {
+				"walk" : 1.4,
+				"idle" : 13.0,
+				"attack" : 1.0
 			},
-			"missile" :
-			{
-				"projectile": "ruins092/projectiles/green.def",
+			"missile" : {
+				"projectile" : "ruins092/projectiles/green.def",
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [ 90, 72, 45, 27, 0, -27, -45, -72, -90 ],
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				],
 				"offset" : {
 					"lowerX" : 0,
 					"lowerY" : 0,
@@ -91,14 +92,13 @@
 				}
 			}
 		},
-		"sound" :
-		{
-			"attack": "MONKATTK.wav",
-			"defend": "MONKDFND.wav",
-			"killed": "MONKKILL.wav",
-			"move": "MONKMOVE.wav",
-			"shoot": "MONKSHOT.wav",
-			"wince": "MONKWNCE.wav"
+		"sound" : {
+			"attack" : "MONKATTK.wav",
+			"defend" : "MONKDFND.wav",
+			"killed" : "MONKKILL.wav",
+			"move" : "MONKMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "MONKWNCE.wav"
 		}
 	}
 }

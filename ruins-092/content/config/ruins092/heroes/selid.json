@@ -1,8 +1,16 @@
- {
+{
 	"rn092_selid" : {
 		"army" : [
-			{ "creature" : "griffin", "max" : 4, "min" : 2 },
-			{ "creature" : "griffin", "max" : 2, "min" : 1 }
+			{
+				"creature" : "griffin",
+				"max" : 4,
+				"min" : 2
+			},
+			{
+				"creature" : "griffin",
+				"max" : 2,
+				"min" : 1
+			}
 		],
 		"class" : "guardian_092",
 		"images" : {
@@ -12,8 +20,14 @@
 			"specialtySmall" : "ruins092/heroes/selid/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "leadership" },
-			{ "level" : "basic", "skill" : "eagleEye" }
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			},
+			{
+				"level" : "basic",
+				"skill" : "eagleEye"
+			}
 		],
 
 		"specialty" : {

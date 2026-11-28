@@ -1,7 +1,11 @@
 {
 	"rn092_thar" : {
 		"army" : [
-			{ "creature" : "rn092_stag", "max" : 13, "min" : 9 }
+			{
+				"creature" : "rn092_stag",
+				"max" : 13,
+				"min" : 9
+			}
 		],
 		"class" : "guardian_092",
 		"images" : {
@@ -11,36 +15,56 @@
 			"specialtySmall" : "ruins092/heroes/thar/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "leadership" },
-			{ "level" : "basic", "skill" : "earthMagic" }
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			},
+			{
+				"level" : "basic",
+				"skill" : "earthMagic"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"ore" :
-					{
-						"subtype" : "resource.ore",
-						"type" : "GENERATE_RESOURCE",
-						"val" : 2,
-						"valueType" : "BASE_NUMBER"
-					},
-				"stoneGolem" :
-					{
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "stoneGolem", "includeUpgrades": true} ],
-						"type" : "STACKS_SPEED",
-						"val" : 1
-					},
-				"diamondGolem" :
-					{
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "diamondGolem", "includeUpgrades": false} ],
-						"type" : "STACKS_SPEED",
-						"val" : 1
-					},
-				"livingStone" :
-					{
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_livingStone", "includeUpgrades": true} ],
-						"type" : "STACKS_SPEED",
-						"val" : 1
-					}
+				"ore" : {
+					"subtype" : "resource.ore",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 2,
+					"valueType" : "BASE_NUMBER"
+				},
+				"stoneGolem" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "stoneGolem",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "STACKS_SPEED",
+					"val" : 1
+				},
+				"diamondGolem" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "diamondGolem",
+							"includeUpgrades" : false
+						}
+					],
+					"type" : "STACKS_SPEED",
+					"val" : 1
+				},
+				"livingStone" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rn092_livingStone",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "STACKS_SPEED",
+					"val" : 1
+				}
 			}
 		},
 		"texts" : {

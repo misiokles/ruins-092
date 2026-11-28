@@ -1,8 +1,16 @@
 {
 	"rn092_oghan" : {
 		"army" : [
-			{ "creature" : "dendroidGuard", "max" : 5, "min" : 3 },
-			{ "creature" : "dendroidGuard", "max" : 2, "min" : 1 }
+			{
+				"creature" : "dendroidGuard",
+				"max" : 5,
+				"min" : 3
+			},
+			{
+				"creature" : "dendroidGuard",
+				"max" : 2,
+				"min" : 1
+			}
 		],
 		"class" : "guardian_092",
 		"images" : {
@@ -12,24 +20,34 @@
 			"specialtySmall" : "ruins092/heroes/oghan/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "earthMagic" },
-			{ "level" : "basic", "skill" : "offence" }
+			{
+				"level" : "basic",
+				"skill" : "earthMagic"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"wood" :	
-					{
-						"subtype" : "resource.wood",
-						"type" : "GENERATE_RESOURCE",
-						"val" : 2,
-						"valueType" : "BASE_NUMBER"
-					},
-				"speed" :
-					{
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "dendroidGuard", "includeUpgrades": true} ],
-						"type" : "STACKS_SPEED",
-						"val" : 1
-					}
+				"wood" : {
+					"subtype" : "resource.wood",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 2,
+					"valueType" : "BASE_NUMBER"
+				},
+				"speed" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "dendroidGuard",
+							"includeUpgrades" : true
+						}
+					],
+					"type" : "STACKS_SPEED",
+					"val" : 1
+				}
 			}
 		},
 		"texts" : {

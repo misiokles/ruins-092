@@ -1,18 +1,16 @@
 {
-	"hermit_092" :
-	{
+	"hermit_092" : {
 		"animation" : {
-			"battle" : 
-			{
+			"battle" : {
 				"female" : "ruins092/classes/hermit/female.def",
-				"male"   : "ruins092/classes/hermit/male.def"
+				"male" : "ruins092/classes/hermit/male.def"
 			}
 		},
 		"mapObject" : {
 			"templates" : {
-				"default" : { 
+				"default" : {
 					"animation" : "ruins092/classes/hermit/adventure.def",
-					"editorAnimation": "ruins092/classes/hermit/editor.def" 
+					"editorAnimation" : "ruins092/classes/hermit/editor.def"
 				}
 			}
 		},
@@ -20,29 +18,25 @@
 		"faction" : "ruins_092",
 		"commander" : "rn092_hermit",
 		"affinity" : "magic",
-		"primarySkills" :
-		{
-			"attack"     : 0,
-			"defence"    : 1,
+		"primarySkills" : {
+			"attack" : 0,
+			"defence" : 1,
 			"spellpower" : 1,
-			"knowledge"  : 3
+			"knowledge" : 3
 		},
-		"lowLevelChance" :
-		{
-			"attack"     : 15,
-			"defence"    : 25,
+		"lowLevelChance" : {
+			"attack" : 15,
+			"defence" : 25,
 			"spellpower" : 35,
-			"knowledge"  : 25
+			"knowledge" : 25
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 20,
-			"defence"    : 20,
+		"highLevelChance" : {
+			"attack" : 20,
+			"defence" : 20,
 			"spellpower" : 30,
-			"knowledge"  : 30
+			"knowledge" : 30
 		},
-		"secondarySkills" :
-		{
+		"secondarySkills" : {
 			"airMagic" : 6,
 			"archery" : 2,
 			"armorer" : 4,
@@ -67,8 +61,7 @@
 			"firstAid" : 5
 		},
 		"defaultTavern" : 4,
-		"tavern" :
-		{
+		"tavern" : {
 			"castle" : 3,
 			"conflux" : 2,
 			"dungeon" : 4,

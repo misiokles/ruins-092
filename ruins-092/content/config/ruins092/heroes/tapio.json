@@ -1,11 +1,23 @@
 {
 	"rn092_tapio" : {
 		"army" : [
-			{ "creature" : "rn092_highStag", "max" : 10, "min" : 5 },
-			{ "creature" : "rn092_darkStag", "max" : 5, "min" : 3 }
+			{
+				"creature" : "rn092_highStag",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "rn092_darkStag",
+				"max" : 5,
+				"min" : 3
+			}
 		],
 		"class" : "runemaster_092",
-		"spellbook" : [ "protectFire","protectAir","protectWater" ],
+		"spellbook" : [
+			"protectFire",
+			"protectAir",
+			"protectWater"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/tapio/large.png",
 			"small" : "ruins092/heroes/tapio/small.png",
@@ -13,20 +25,21 @@
 			"specialtySmall" : "ruins092/heroes/tapio/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "advanced", "skill" : "resistance" }
+			{
+				"level" : "advanced",
+				"skill" : "resistance"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"aura": 
-					{
-						"type" : "SPELL_RESISTANCE_AURA",
-						"val" : 5
-					},
-				"magicRes" :
-					{
-						"type" : "MAGIC_RESISTANCE",
-						"val" : 5
-					}
+				"aura" : {
+					"type" : "SPELL_RESISTANCE_AURA",
+					"val" : 5
+				},
+				"magicRes" : {
+					"type" : "MAGIC_RESISTANCE",
+					"val" : 5
+				}
 			}
 		},
 		"texts" : {

@@ -1,20 +1,16 @@
-	{
-	"rn092_solitary" : 
-	{
-		"name" :
-		{
+{
+	"rn092_solitary" : {
+		"name" : {
 			"singular" : "Solitary",
 			"plural" : "Solitaries"
 		},
-		"upgrades":
-		[
+		"upgrades" : [
 			"rn092_hermit"
 		],
 		"level" : 4,
 		"special" : false,
-		"faction" : "ruins_092", 
-		"cost" : 
-		{
+		"faction" : "ruins_092",
+		"cost" : {
 			"wood" : 0,
 			"mercury" : 0,
 			"ore" : 0,
@@ -26,55 +22,60 @@
 		"fightValue" : 558,
 		"aiValue" : 573,
 		"growth" : 4,
-		
+
 		"attack" : 9,
 		"defense" : 7,
 		"hitPoints" : 27,
 		"shots" : 20,
 		"speed" : 5,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 7,
 			"max" : 10
 		},
 		"spellPoints" : 50,
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 10,
 			"max" : 20
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"shooter": {
-				"type":"SHOOTER"
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
-			"fighter": {
-				"type": "NO_MELEE_PENALTY"
+			"fighter" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"magic": {
-				"type": "MAGIC_MIRROR",
-				"val": 10
+			"magic" : {
+				"type" : "MAGIC_MIRROR",
+				"val" : 10
 			}
 		},
-		"hasDoubleWeek": false,
-		"graphics" :
-		{
+		"hasDoubleWeek" : false,
+		"graphics" : {
 			"animation" : "ruins092/creatures/solitary/battle.def",
 			"map" : "ruins092/creatures/solitary/adventure.def",
 			"iconSmall" : "ruins092/creatures/solitary/small.png",
 			"iconLarge" : "ruins092/creatures/solitary/large.png",
-			"timeBetweenFidgets" : 1.00,
-			"animationTime" :
-			{
-				"walk" : 1.10,
-				"idle" : 23.00,
-				"attack" : 1.20
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.1,
+				"idle" : 23.0,
+				"attack" : 1.2
 			},
-			"missile" :
-			{
-				"projectile": "ruins092/creatures/solitary/missile.def",
+			"missile" : {
+				"projectile" : "ruins092/creatures/solitary/missile.def",
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [ 90, 72, 45, 27, 0, -27, -45, -72, -90 ],
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				],
 				"offset" : {
 					"lowerX" : 28,
 					"lowerY" : 3,
@@ -85,14 +86,13 @@
 				}
 			}
 		},
-		"sound" :
-		{
-			"attack": "OGREATTK.wav",
-			"defend": "OGREDFND.wav",
-			"killed": "OGREKILL.wav",
-			"move": "OGREMOVE.wav",
-			"shoot": "MONKSHOT.wav",
-			"wince": "OGREWNCE.wav"
+		"sound" : {
+			"attack" : "OGREATTK.wav",
+			"defend" : "OGREDFND.wav",
+			"killed" : "OGREKILL.wav",
+			"move" : "OGREMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "OGREWNCE.wav"
 		}
 	}
 }

@@ -1,8 +1,16 @@
 {
 	"rn092_peryt" : {
 		"army" : [
-			{ "creature" : "rn092_stag", "max" : 10, "min" : 5 },
-			{ "creature" : "rn092_highStag", "max" : 5, "min" : 2 }
+			{
+				"creature" : "rn092_stag",
+				"max" : 10,
+				"min" : 5
+			},
+			{
+				"creature" : "rn092_highStag",
+				"max" : 5,
+				"min" : 2
+			}
 		],
 		"class" : "guardian_092",
 		"images" : {
@@ -12,8 +20,14 @@
 			"specialtySmall" : "ruins092/heroes/peryt/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "pathfinding" },
-			{ "level" : "basic", "skill" : "firstAid" }
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			},
+			{
+				"level" : "basic",
+				"skill" : "firstAid"
+			}
 		],
 		"specialty" : {
 			"creature" : "rn092_stag"

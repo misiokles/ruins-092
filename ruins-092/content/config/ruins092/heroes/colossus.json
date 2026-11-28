@@ -1,9 +1,21 @@
 {
 	"rn092_colossus" : {
 		"army" : [
-			{ "creature" : "stoneGolem", "max" : 5, "min" : 2 },
-			{ "creature" : "stoneGolem", "max" : 4, "min" : 1 },
-			{ "creature" : "stoneGolem", "max" : 3, "min" : 1 }
+			{
+				"creature" : "stoneGolem",
+				"max" : 5,
+				"min" : 2
+			},
+			{
+				"creature" : "stoneGolem",
+				"max" : 4,
+				"min" : 1
+			},
+			{
+				"creature" : "stoneGolem",
+				"max" : 3,
+				"min" : 1
+			}
 		],
 		"class" : "guardian_092",
 		"images" : {
@@ -13,8 +25,14 @@
 			"specialtySmall" : "ruins092/heroes/colossus/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "armorer" },
-			{ "level" : "basic", "skill" : "resistance" }
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			},
+			{
+				"level" : "basic",
+				"skill" : "resistance"
+			}
 		],
 
 		"specialty" : {

@@ -1,10 +1,16 @@
 {
 	"rn092_leshy" : {
 		"army" : [
-			{ "creature" : "rn092_darkStag", "max" : 10, "min" : 5 }
+			{
+				"creature" : "rn092_darkStag",
+				"max" : 10,
+				"min" : 5
+			}
 		],
 		"class" : "hermit_092",
-		"spellbook" : [ "deathRipple" ],
+		"spellbook" : [
+			"deathRipple"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/leshy/large.bmp",
 			"small" : "ruins092/heroes/leshy/small.bmp",
@@ -12,32 +18,44 @@
 			"specialtySmall" : "ruins092/heroes/leshy/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "advanced", "skill" : "mysticism" }
+			{
+				"level" : "advanced",
+				"skill" : "mysticism"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"bonus1" :
-					{
-						"type" : "SPELL",
-						"subtype" : "spell.deathRipple",
-						"val" : 1
-					},
-				"bonus2" :
-					{
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_birdStalker", "includeUpgrades": true} ],
-						"subtype" : "spell.deathRipple",
-						"type" : "SPELL_IMMUNITY",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER"
-					},
-				"bonus3" :
-					{
-						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_stag", "includeUpgrades": true} ],
-						"subtype" : "spell.deathRipple",
-						"type" : "SPELL_IMMUNITY",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER"
-					}
+				"bonus1" : {
+					"type" : "SPELL",
+					"subtype" : "spell.deathRipple",
+					"val" : 1
+				},
+				"bonus2" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rn092_birdStalker",
+							"includeUpgrades" : true
+						}
+					],
+					"subtype" : "spell.deathRipple",
+					"type" : "SPELL_IMMUNITY",
+					"val" : 1,
+					"valueType" : "BASE_NUMBER"
+				},
+				"bonus3" : {
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "rn092_stag",
+							"includeUpgrades" : true
+						}
+					],
+					"subtype" : "spell.deathRipple",
+					"type" : "SPELL_IMMUNITY",
+					"val" : 1,
+					"valueType" : "BASE_NUMBER"
+				}
 			}
 		},
 		"texts" : {

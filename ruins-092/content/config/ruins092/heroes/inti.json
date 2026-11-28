@@ -1,11 +1,21 @@
 {
 	"rn092_inti" : {
 		"army" : [
-			{ "creature" : "rn092_pygmy", "max" : 17, "min" : 10 },
-			{ "creature" : "rn092_highStag", "max" : 7, "min" : 5 }
+			{
+				"creature" : "rn092_pygmy",
+				"max" : 17,
+				"min" : 10
+			},
+			{
+				"creature" : "rn092_highStag",
+				"max" : 7,
+				"min" : 5
+			}
 		],
 		"class" : "runemaster_092",
-		"spellbook" : [ "forgetfulness" ],
+		"spellbook" : [
+			"forgetfulness"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/inti/large.bmp",
 			"small" : "ruins092/heroes/inti/small.bmp",
@@ -13,32 +23,37 @@
 			"specialtySmall" : "ruins092/heroes/inti/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "advanced", "skill" : "scholar" }
+			{
+				"level" : "advanced",
+				"skill" : "scholar"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"bonus1" :
-					{"type": "ALIGNMENT_MIX", "subtype": "alignmentGood"},
-"bonus1V18" : {"type": "ALIGNMENT_MIX", "subtype": "alignmentNeutral"},
-				"bonus2" :
-					{
-						"type" : "LUCK",
-						"val" : 0,
-						"valueType" : "AT_MOST",
-						"propagator": "BATTLE_WIDE"
-					},
-				"bonus3" :
-					{
-						"type" : "MORALE",
-						"val" : 0,
-						"valueType" : "AT_MOST",
-						"propagator": "BATTLE_WIDE"
-					},
-				"bonus4": 
-					{
-						"type" : "NEGATE_ALL_NATURAL_IMMUNITIES",
-						"subtype" : "immunityBattleWide"
-					}
+				"bonus1" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentGood"
+				},
+				"bonus1V18" : {
+					"type" : "ALIGNMENT_MIX",
+					"subtype" : "alignmentNeutral"
+				},
+				"bonus2" : {
+					"type" : "LUCK",
+					"val" : 0,
+					"valueType" : "AT_MOST",
+					"propagator" : "BATTLE_WIDE"
+				},
+				"bonus3" : {
+					"type" : "MORALE",
+					"val" : 0,
+					"valueType" : "AT_MOST",
+					"propagator" : "BATTLE_WIDE"
+				},
+				"bonus4" : {
+					"type" : "NEGATE_ALL_NATURAL_IMMUNITIES",
+					"subtype" : "immunityBattleWide"
+				}
 			}
 		},
 		"texts" : {

@@ -1,10 +1,16 @@
 {
 	"rn092_ogma" : {
 		"army" : [
-			{ "creature" : "rn092_highStag", "max" : 9, "min" : 4 }
+			{
+				"creature" : "rn092_highStag",
+				"max" : 9,
+				"min" : 4
+			}
 		],
 		"class" : "runemaster_092",
-		"spellbook" : [ "sorrow" ],
+		"spellbook" : [
+			"sorrow"
+		],
 		"images" : {
 			"large" : "ruins092/heroes/ogma/large.png",
 			"small" : "ruins092/heroes/ogma/small.png",
@@ -12,23 +18,27 @@
 			"specialtySmall" : "ruins092/heroes/ogma/ssmall.png"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "diplomacy" },
-			{ "level" : "basic", "skill" : "luck" }
+			{
+				"level" : "basic",
+				"skill" : "diplomacy"
+			},
+			{
+				"level" : "basic",
+				"skill" : "luck"
+			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"morale" :
-					{
-						"type" : "MORALE",
-						"val" : 1,
-						"valueType" : "ADDITIVE_VALUE"
-					},
-				"mirth" :	
-					{
-						"addInfo" : 0,
-						"subtype" : "spell.mirth",
-						"type" : "SPECIAL_PECULIAR_ENCHANT"
-					}
+				"morale" : {
+					"type" : "MORALE",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE"
+				},
+				"mirth" : {
+					"addInfo" : 0,
+					"subtype" : "spell.mirth",
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
+				}
 			}
 		},
 		"texts" : {
