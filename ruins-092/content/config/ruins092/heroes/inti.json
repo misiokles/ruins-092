@@ -18,21 +18,20 @@
 		"specialty" : {
 			"bonuses" : {
 				"bonus1" :
-					{
-						"type" : "NONEVIL_ALIGNMENT_MIX"
-					},
+					{"type": "ALIGNMENT_MIX", "subtype": "alignmentGood"},
+"bonus1V18" : {"type": "ALIGNMENT_MIX", "subtype": "alignmentNeutral"},
 				"bonus2" :
 					{
 						"type" : "LUCK",
 						"val" : 0,
-						"valueType" : "INDEPENDENT_MIN",
+						"valueType" : "AT_MOST",
 						"propagator": "BATTLE_WIDE"
 					},
 				"bonus3" :
 					{
 						"type" : "MORALE",
 						"val" : 0,
-						"valueType" : "INDEPENDENT_MIN",
+						"valueType" : "AT_MOST",
 						"propagator": "BATTLE_WIDE"
 					},
 				"bonus4": 

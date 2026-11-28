@@ -3,7 +3,7 @@
 	"description" : "Ruins town\nVersion 0.9 - 2018/03/03\n\nMod done with much affection, enjoy. I await your feedback.\n\n More info at http://heroescommunity.com/viewthread.php3?TID=44951 or https://heroes3fico.tumblr.com/post/171459985427/ruins-town",
 	"author" : "Fiorin",
 	"contact" : "https://fior.in",
-	"version" : "0.92.1",
+	"version" : "0.92.2",
 	"modType" : "Town",
 	"compatibility" :
 	{
@@ -11,6 +11,14 @@
 	},	
 	"changelog" :
 	{
+		"0.92.2" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST.",
+			"Migrated Fear to a 10% FEARFUL aura targeting living enemies.",
+			"Replaced non-evil alignment mixing with good and neutral ALIGNMENT_MIX bonuses.",
+			"Migrated the no-retreat bonus to BATTLE_CAN_FLEE.",
+			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER.",
+			"Updated creature limiters to named creature and includeUpgrades fields."
+		],
 		"0.92.1"   : [ "Update to vcmi-1.5 format" ],
 		"0.92.0"   : [ "Initial release" ]
 	},

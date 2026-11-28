@@ -26,7 +26,7 @@
 					},
 				"speed" :
 					{
-						"limiters" : [ { "parameters" : [ "dendroidGuard", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "dendroidGuard", "includeUpgrades": true} ],
 						"type" : "STACKS_SPEED",
 						"val" : 1
 					}

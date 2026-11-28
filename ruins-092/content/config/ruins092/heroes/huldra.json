@@ -18,10 +18,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"noFlee" :
-					{
-						"type" : "BATTLE_NO_FLEEING",
-						"propagator": "BATTLE_WIDE",
-					}
+					{"type": "BATTLE_CAN_FLEE", "propagator": "BATTLE_WIDE", "val": -100}
 			}
 		},
 		"texts" : {

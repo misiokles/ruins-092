@@ -20,7 +20,7 @@
 					{
 						"type" : "CREATURE_GROWTH_PERCENT",
 						"val" : 15,
-						"propagator": "PLAYER_PROPAGATOR"
+						"propagator": "PLAYER"
 					}
 			}
 		},

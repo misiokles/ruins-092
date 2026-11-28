@@ -24,7 +24,7 @@
 					},
 				"bonus2" :
 					{
-						"limiters" : [ { "parameters" : [ "rn092_birdStalker", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_birdStalker", "includeUpgrades": true} ],
 						"subtype" : "spell.deathRipple",
 						"type" : "SPELL_IMMUNITY",
 						"val" : 1,
@@ -32,7 +32,7 @@
 					},
 				"bonus3" :
 					{
-						"limiters" : [ { "parameters" : [ "rn092_stag", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_stag", "includeUpgrades": true} ],
 						"subtype" : "spell.deathRipple",
 						"type" : "SPELL_IMMUNITY",
 						"val" : 1,

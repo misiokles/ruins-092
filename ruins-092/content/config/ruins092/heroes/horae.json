@@ -21,7 +21,7 @@
 						"type" : "SPELL",
 						"subtype" : "spell.earthquake",
 						"val" : 3,
-						"valueType" : "INDEPENDENT_MAX"
+						"valueType" : "AT_LEAST"
 					}
 			}
 		},

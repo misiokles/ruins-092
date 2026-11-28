@@ -25,19 +25,19 @@
 					},
 				"stoneGolem" :
 					{
-						"limiters" : [ { "parameters" : [ "stoneGolem", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "stoneGolem", "includeUpgrades": true} ],
 						"type" : "STACKS_SPEED",
 						"val" : 1
 					},
 				"diamondGolem" :
 					{
-						"limiters" : [ { "parameters" : [ "diamondGolem", false ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "diamondGolem", "includeUpgrades": false} ],
 						"type" : "STACKS_SPEED",
 						"val" : 1
 					},
 				"livingStone" :
 					{
-						"limiters" : [ { "parameters" : [ "rn092_livingStone", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_livingStone", "includeUpgrades": true} ],
 						"type" : "STACKS_SPEED",
 						"val" : 1
 					}

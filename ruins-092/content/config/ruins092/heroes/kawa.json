@@ -26,22 +26,22 @@
 					},
 				"bonus2" :
 					{	
-						"limiters" : [ { "parameters" : [ "rn092_solitary", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "rn092_solitary", "includeUpgrades": true} ],
 						"type" : "NO_WALL_PENALTY"
 					},
 				"bonus3" :
 					{	
-						"limiters" : [ { "parameters" : [ "sharpshooter", false ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "sharpshooter", "includeUpgrades": false} ],
 						"type" : "NO_WALL_PENALTY"
 					},
 				"bonus4" :
 					{	
-						"limiters" : [ { "parameters" : [ "woodElf", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "woodElf", "includeUpgrades": true} ],
 						"type" : "NO_WALL_PENALTY"
 					},
 				"bonus5" :
 					{	
-						"limiters" : [ { "parameters" : [ "lizardman", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+						"limiters" : [ {"type": "CREATURE_TYPE_LIMITER", "creature": "lizardman", "includeUpgrades": true} ],
 						"type" : "NO_WALL_PENALTY"
 					}
 			}
